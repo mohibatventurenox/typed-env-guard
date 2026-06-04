@@ -1,6 +1,6 @@
 {
   "name": "typed-env-guard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
@@ -27,6 +27,14 @@
   "engines": {
     "node": ">=18"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohibatventurenox/typed-env-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mohibatventurenox/typed-env-guard/issues"
+  },
+  "homepage": "https://github.com/mohibatventurenox/typed-env-guard#readme",
   "devDependencies": {
     "@types/node": "^25.9.1",
     "tsup": "^8.5.1",
